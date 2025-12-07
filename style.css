@@ -28,12 +28,11 @@ header{
 
 .header_image{
     width: 100%;
+    border-radius: 10px 10px 11px;
 }
 
 .img2{
     height: 400px;
-
-    
 }
 
 .img3{
@@ -45,13 +44,16 @@ header{
     background-color: #62C5A4;
     display: flex;
     align-items: center;
+    border-radius: 10px 10px 11px;
 }
 
 .header_text{
     display: flex;
     align-items: center ;
     display: flex;
-    margin-top: 50px;    
+    margin-top: 50px;
+    padding-left: 20px;
+       
 }
 
 .header_te{
@@ -62,10 +64,20 @@ header{
     margin-top: 50px;
     margin-right: 70.6px;
     transition: 0.3s all;
+    cursor: pointer;
+     border-radius: 8px;
 
 }
 
 
 .header_te:hover{
     background-color:cadetblue;
+    box-shadow: 2px 2px 4px;
 }
+
+.line:hover{
+    box-shadow: 2px 2px 4px;
+    transition: 0.5s;
+
+}
+
